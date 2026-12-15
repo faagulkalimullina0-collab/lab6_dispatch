@@ -1,0 +1,10 @@
+{
+  "volume_by_product": {
+    "АИ-92": 2400.0
+  },
+  "volume_by_status": {
+    "доставлено": 2400.0
+  },
+  "unique_destinations": 1,
+  "shipments": 1
+}
